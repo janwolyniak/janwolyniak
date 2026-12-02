@@ -4,7 +4,7 @@
 
 I work on financial time-series forecasting with the Quantitative Finance Research Group at the University of Warsaw, where I'm pursuing an MSc in Quantitative Finance.
 
-[LinkedIn](https://www.linkedin.com/in/jan-wolyniak) · [Research group](https://qfrg.wne.uw.edu.pl/) · Warsaw, Poland
+[LinkedIn](https://www.linkedin.com/in/jan-wolyniak) · [Quantitative Finance Research Group](https://qfrg.wne.uw.edu.pl/about/members/) · Warsaw, Poland
 
 ## Selected projects
 
@@ -18,7 +18,7 @@ I work on financial time-series forecasting with the Quantitative Finance Resear
 
 - Built sales forecasting models and workflow automations, and advised on automated arbitrage and market-making systems.
 - Built and deployed NLP and LLM systems, including tools for searching internal documents and data.
--  Built Python and PostgreSQL pipelines that processed over one million records for applied research.
+- Built Python and PostgreSQL pipelines that processed over one million records for applied research.
 - Developed Python APIs for enterprise financial software and optimized PostgreSQL queries.
 
 ## Tech stack
@@ -31,4 +31,4 @@ I work on financial time-series forecasting with the Quantitative Finance Resear
 
 - **Best Student Presentation Award, first place** - International Symposium on Forecasting, Montréal, 2026. [Announcement](https://qfrg.wne.uw.edu.pl/news/wne-uw-team-at-the-international-symposium-on-forecasting-in-montreal/)
 - **First place, Team 4σ** - Warsaw Econometric Challenge, 2026. [Results](https://www.wne.uw.edu.pl/news/laureaci-konkursu-warsaw-econometric-challenge-edycji-2026-wylonieni)
-- **Second place overall, University of Warsaw team** - Rotman International Trading Competition, 2026. [Results](https://www.wne.uw.edu.pl/news/2-miejsce-w-prestizowym-konkursie-rotman-international-trading-competition-2026-dla-druzyny-uniwersytetu-warszawskiego)
+- **Second place overall, University of Warsaw team** - Rotman International Trading Competition, 2026. [Results](https://www.rotman.utoronto.ca/faculty-and-research/education-labs/bmo-financial-group-finance-research-and-trading-lab/rotman-international-trading-competition/results/?utm_source=chatgpt.com)
